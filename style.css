@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+}
+
+header {
+    background-color: #1f3b4d;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header img {
+    width: 120px;
+    border-radius: 50%;
+    border: 7px solid #00c2cb;
+}
+
+header h1 {
+    margin: 10px 0 5px;
+}
+
+main {
+    width: 800px;
+    margin: -10px auto 40px;
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 20px;
+}
